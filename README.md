@@ -1,1 +1,37 @@
-# Week-1-Assignments-CSS-Layout-Animation-Showcase
+# CSS Challenge
+
+Three focused CSS exercises built with plain HTML and CSS (no JavaScript, no libraries).
+
+## Challenges
+| Page | What it shows |
+|---|---|
+| `flexbox.html` | Feature cards and testimonials in a Flexbox row (3 across on desktop, stacked below 768px), using `justify-content`, `align-items`, `gap` and flexible widths, with hover effects. Also a call-to-action strip aligned with `space-between`. |
+| `grid.html` | A dashboard with 8 cards in `repeat(4, minmax(0, 1fr))` columns that becomes 2 and then 1 column, plus a 6-tile `auto-fit` gallery. |
+| `animation.html` | Button hover, loading spinner, fade-in reveal, card lift and animated underline link, using `transition`, `transform` and `@keyframes`. Motion is reduced with `prefers-reduced-motion`. |
+
+## File structure
+```
+css-challenge/
+├── index.html
+├── flexbox.html
+├── grid.html
+├── animation.html
+├── css/
+│   ├── base.css        shared tokens, typography, header, cards
+│   ├── flexbox.css
+│   ├── grid.css
+│   └── animation.css
+├── screenshots/
+│   ├── flexbox-desktop.png
+│   ├── flexbox-mobile.png
+│   ├── grid-challenge.png
+│   └── animation-component.png
+└── README.md
+```
+
+## Setup
+Open `index.html` in a browser. To deploy, enable GitHub Pages for the `main` branch.
+
+## Notes
+- Absolute positioning is used only for the animated underline pseudo-element.
+- Responsive behaviour was checked at 390px, 768px and 1280px widths.
