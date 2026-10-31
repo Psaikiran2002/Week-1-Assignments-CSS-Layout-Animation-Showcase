@@ -31,6 +31,41 @@ css-challenge/
 
 ## Setup
 Open `index.html` in a browser. To deploy, enable GitHub Pages for the `main` branch.
+---
+
+## CSS Layout & Animation Challenge
+
+### Objective
+Practise CSS layout (Flexbox and Grid) and pure-CSS animation techniques through a set of small challenges.
+
+### Tech Stack
+- HTML5
+- CSS3 (keyframes, transitions, Grid, Flexbox)
+- Tailwind CSS (CDN)
+- JavaScript
+- Lucide Icons
+
+### Features Implemented
+- Flexbox challenge with desktop and mobile views
+- CSS Grid challenge with a grid overlay toggle
+- Button hover effects (lift, glow, ripple)
+- Loader and spinner animations with pause / play control
+- Fade-in sequences that can be re-triggered
+- Layered and positioned element demos
+
+### Live Link
+ (https://claude.ai/artifact/DpCk1maAhPpJQd7YyySQnu)
+### Git Hub Link
+ https://psaikiran2002.github.io/Week-1-Assignments-CSS-Layout-Animation-Showcase/
+
+ ### Screenshots
+![Flexbox desktop view](screenshots/flexbox-desktop.png)
+![Flexbox mobile view](screenshots/flexbox-mobile.png)
+![Grid challenge result](screenshots/grid-challenge.png)
+![Animation component state](screenshots/animation-state.png)
+
+---
+
 
 ## Notes
 - Absolute positioning is used only for the animated underline pseudo-element.
