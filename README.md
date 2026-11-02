@@ -64,6 +64,13 @@ Practise CSS layout (Flexbox and Grid) and pure-CSS animation techniques through
 ![Grid challenge result](screenshots/grid-challenge.png)
 ![Animation component state](screenshots/animation-state.png)
 
+### Author: P saikiran
+
+GitHub: @Psaikiran2002
+
+LinkedIn: https://www.linkedin.com/in/pilli-saikiran-500a61235
+
+Email: saikiran.reddi2002@gmail.com
 ---
 
 
